@@ -1,0 +1,4 @@
+Pillow
+sounddevice
+scipy
+numpy
